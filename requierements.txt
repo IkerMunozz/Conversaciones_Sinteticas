@@ -1,0 +1,6 @@
+openai
+datasets
+huggingface_hub
+pandas
+tqdm
+python-dotenv
